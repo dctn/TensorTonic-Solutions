@@ -6,6 +6,5 @@ def simple_moving_average(values: list, window_size: int) -> list:
     r = []
     
     for start in range(0,len(values)-window_size+1):
-        current = sum(values[start:window_size+start])
-        r.append(current/window_size)
+        r.append(sum(values[start:window_size+start])/window_size)
     return r

@@ -6,6 +6,6 @@ def sample_var_std(x: list) -> dict:
     """
     # Write code here
     mean = np.mean(x)
-    var =  sum((x - mean) ** 2) / (len(x) - 1)
+    var =  np.sum((x - mean) ** 2) / (len(x) - 1)
     std = var ** 0.5
     return  {"variance": var, "standard_deviation": std}

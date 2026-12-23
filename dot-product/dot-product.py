@@ -5,7 +5,9 @@ def dot_product(x: list, y: list) -> float:
     Returns the dot product as a float.
     """
     # Write code here
-    sum_ = 0
+    r = 0
+
     for i in range(len(x)):
-        sum_ += x[i] * y[i]
-    return sum_
+        r += x[i] * y[i]
+
+    return r
